@@ -1,0 +1,8 @@
+Investigated MCCP mismatch between Veeva vs DWH/Compass for ZA territory.
+Completed end-to-end validation across ODS → COLA → BIER → RPT layers.
+Confirmed Compass and DWH data are internally consistent.
+Validated aggregation logic, HCP-level grain, territory scope, and cycle plan alignment.
+Ruled out DWH aggregation / duplication issue.
+Identified mismatch is due to Veeva-specific business filtering / KPI calculation logic differences, not a DWH data defect.
+No Data Engineering code changes required from DWH side at this stage.
+Detailed technical analysis document prepared and shared with findings.

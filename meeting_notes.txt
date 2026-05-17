@@ -1,0 +1,1 @@
+On this action item, I completed full validation from source lineage through reporting layers and confirmed DWH/Compass data is consistent. We also checked aggregation logic and scope alignment. The mismatch appears to be due to business logic differences in how Veeva calculates or filters MCCP KPIs, rather than a DWH defect. Detailed analysis has been documented and shared.
